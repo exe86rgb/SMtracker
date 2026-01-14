@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ['nodejs-18_x', 'python3', 'gcc', 'gnumake', 'cmake']
+
+[phases.install]
+cmds = ['npm ci --legacy-peer-deps']
+
+[start]
+cmd = 'node bot.js discord'
