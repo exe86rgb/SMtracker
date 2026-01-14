@@ -1,0 +1,29 @@
+{
+  "name": "lifeboat-scanner-bot",
+  "version": "1.0.0",
+  "description": "Minecraft Bedrock Lifeboat server scanner with Discord integration and alt detection",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js discord",
+    "find": "node bot.js find",
+    "logall": "node bot.js logall"
+  },
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "lifeboat",
+    "discord",
+    "bot",
+    "scanner",
+    "alt-detection"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bedrock-protocol": "^3.x.x",
+    "discord.js": "^14.x.x"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
